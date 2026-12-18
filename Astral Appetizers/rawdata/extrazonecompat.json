@@ -1,0 +1,15 @@
+{
+// CPZ Palette (LelJader)
+	"cpz_palette": { "File": "CPZ.bin" },
+	"cpz_underwater_palette": { "File": "CPZUW.bin" },
+// Tiles
+	"cpz_tiles": { "File": "cpz-leljader/Tiles.bin" },
+// Chunks
+	"cpz_chunks": { "File": "cpz-leljader/Chunks.bin" },
+	
+// Blocks
+	"cpz_blocks": { "File": "cpz-leljader/Blocks.bin" }
+
+}
+
+

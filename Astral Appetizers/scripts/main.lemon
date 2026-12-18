@@ -318,4 +318,6 @@ function void fn072e30() // fade back to blue
 		u16[0xfffffc00 + 0x3d * 2] = 0x0800
 		u16[0xfffffc00 + 0x3e * 2] = 0x0400
 	}
+
+	
 }
